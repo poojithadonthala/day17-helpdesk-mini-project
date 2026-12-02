@@ -1,0 +1,10 @@
+mcp[cli]>=1.20,<2
+langgraph
+langchain-google-genai
+python-dotenv
+pydantic
+chromadb
+google-genai
+rank-bm25
+pytest
+langfuse==5.3.0

@@ -1,0 +1,22 @@
+
+DAY 16 - TOOL-CALLING AGENT EVALUATION
+=======================================
+
+Total test cases: 5
+
+Tool selection accuracy: 100.00%
+Argument accuracy: 100.00%
+Final answer accuracy: 100.00%
+Task success rate: 100.00%
+
+Total tool calls: 5
+Average latency: 6.573 seconds
+
+Input tokens: 4605
+Output tokens: 365
+Total tokens: 4970
+
+API cost: Not calculated (pricing not configured).
+
+Detailed results:
+evaluation_results/tool_results.csv

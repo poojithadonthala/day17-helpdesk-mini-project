@@ -1,0 +1,14 @@
+test_case,input,expected_tool,actual_tool,tool_correct,expected_args,actual_args,args_correct,final_answer,final_answer_correct,task_success,steps,latency_seconds,input_tokens,output_tokens
+TC01,Find the casual leave carry-forward rules in the HR policy.,search_kb,search_kb,True,"{""query"": ""casual leave carry forward""}","{""query"": ""casual leave carry forward rules""}",True,"According to the HR policy regarding Casual Leave:
+
+* Employees receive 12 casual leave days per calendar year.
+* A maximum of 5 unused casual leave days can be carried forward until March 31 of the following year.
+* Any remaining casual leave expires after March 31.",True,True,1,8.615,1045,81
+TC02,Search the knowledge base for IT portal access policy.,search_kb,search_kb,True,"{""query"": ""IT portal access""}","{""query"": ""IT portal access policy""}",True,"The knowledge base search results related to your query cover the following topics:
+
+1. **Password Reset**: Employees can reset passwords via the company self-service password portal, which requires identity verification. If the portal is unavailable, employees should contact the IT helpdesk.
+2. **Software Installation**: Only IT-approved software may be installed on company devices by submitting a request to the IT helpdesk. Administrative privileges are restricted to authorized IT personnel.
+3. **Multi-Factor Authentication (MFA)**: MFA is mandatory for company accounts, and unexpected authentication requests must be reported to IT.",True,True,1,7.181,1013,139
+TC03,Check the status of ticket IT-1001.,get_ticket,get_ticket,True,"{""ticket_id"": ""IT-1001""}","{""ticket_id"": ""IT-1001""}",True,Ticket IT-1001 is currently **Open** with **High** priority and is assigned to IT Support.,True,True,1,4.19,843,47
+TC04,Check the status of ticket IT-9999.,get_ticket,get_ticket,True,"{""ticket_id"": ""IT-9999""}","{""ticket_id"": ""IT-9999""}",True,Ticket IT-9999 was not found in the system.,True,True,1,4.43,834,37
+TC05,Create a support ticket for username student01. Issue: Unable to access the college portal.,create_ticket,create_ticket,True,"{""username"": ""student01"", ""issue"": ""Unable to access the college portal""}","{""issue"": ""Unable to access the college portal."", ""username"": ""student01""}",True,"Support ticket IT-1003 has been successfully created for username `student01` regarding the issue: ""Unable to access the college portal.""",True,True,1,8.447,870,61

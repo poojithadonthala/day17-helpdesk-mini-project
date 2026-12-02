@@ -1,0 +1,16 @@
+DAY 17 - OPTIMIZATION RESULTS
+
+Baseline average agent latency: 6.573 seconds
+Baseline p95 latency: 8.615 seconds
+Baseline task success rate: 100%
+
+Optimization: Exact-query in-memory response cache
+Measured cache lookup latency: 0.0055 ms
+Cache hit: Verified
+Write-action caching: Disabled
+Repeated read-only query: Verified
+
+Cost optimization: Cached responses avoid repeated Gemini API calls.
+Latency optimization: Cached responses bypass agent and LLM execution.
+
+Limitation: Cache is in-memory and resets when the application exits.

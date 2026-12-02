@@ -1,0 +1,21 @@
+{
+    "IT-1001": {
+        "status": "Open",
+        "priority": "High",
+        "assigned_to": "IT Support"
+    },
+    "IT-1002": {
+        "status": "Open",
+        "priority": "High",
+        "assigned_to": "IT Support",
+        "username": "QA_TEST_USE",
+        "issue": "Laptop is not connecting to Wi-Fi"
+    },
+    "IT-1003": {
+        "status": "Open",
+        "priority": "High",
+        "assigned_to": "IT Support",
+        "username": "student01",
+        "issue": "Unable to access the college portal."
+    }
+}
